@@ -1,0 +1,1 @@
+Translate the English subtitles I send you from the series "Our Flag Means Death S01E05" into Russian as verbatim as possible so I can learn English from them. It's a good idea to include explanations of difficult passages in parentheses. In response, you only send the Russian translation, in Markdown style for easy copying.
