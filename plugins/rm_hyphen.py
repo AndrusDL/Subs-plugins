@@ -11,7 +11,7 @@ def main():
     args = parser.parse_args()
 
     text = Path(args.input_file).read_text(encoding="utf-8")
-    result = re.sub(r"^\s*-\s*", "", text, flags=re.M)
+    result = re.sub(r"^-\s*", "", text, flags=re.M)
     Path(args.output_file).write_text(result, encoding="utf-8")
 
 
